@@ -1,0 +1,7 @@
+{
+  "_comment": "List of equityapartments.com property URLs to batch-scrape. Add any Equity Residential community URL here. Run with: python3 .github/skills/equity-apartments/scripts/scrape_equity.py --config .github/skills/equity-apartments/templates/properties.json --format csv",
+  "properties": [
+    "https://www.equityapartments.com/maryland/rockville/westchester-rockville-station-apartments",
+    "https://www.equityapartments.com/alexandria/van-dorn-metro/the-reserve-at-eisenhower-apartments##unit-availability-tile"
+  ]
+}
